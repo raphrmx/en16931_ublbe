@@ -1,3 +1,9 @@
+## 0.1.6
+
+- Builds again with xml 7.2.0, which removed the `XmlName(local, prefix)`
+  constructor the writer used. Prefixed names go through `XmlName.parts`,
+  which xml 7.1 has as well.
+
 ## 0.1.5
 
 - The Peppol code list rules, PEPPOL-EN16931-CL001 to CL008, are checked

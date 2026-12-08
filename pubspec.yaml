@@ -26,7 +26,7 @@ dependencies:
   decimal: ^3.2.6
   en16931: ^0.1.6
   en16931_peppol: ^0.2.0
-  en16931_ubl: ^0.1.8
+  en16931_ubl: ^0.1.10
   xml: ^7.1.0
 
 dev_dependencies:
